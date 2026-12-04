@@ -1,8 +1,8 @@
-name: MASQUE configs (every 12h)
+name: MASQUE configs  
 on:
   schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
+    - cron: "0 */12 * * *"    
+   workflow_dispatch:
 permissions:
   contents: write
 jobs:
@@ -39,7 +39,8 @@ jobs:
 
       - name: Publish to "output" branch (always a single commit)
         run: |
-          mkdir /tmp/pub && cp output/* /tmp/pub/
+          mkdir /tmp/pub
+          cp -r output/. /tmp/pub/      # -r لازم است چون خروجی حالا پوشه دارد (windows/android/ios/v2)
           cd /tmp/pub
           git init -q -b output
           git config user.name "github-actions[bot]"
