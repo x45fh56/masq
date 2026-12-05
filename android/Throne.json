@@ -1,0 +1,498 @@
+{
+  "Throne": [
+    "Keep your client and its core up to date; some versions may not support MASQUE",
+    "Use MASQUE with official endpoints only",
+    "For technical research only. Delete the config after 24 hours"
+  ],
+  "log": {
+    "level": "info"
+  },
+  "dns": {
+    "servers": [
+      {
+        "tag": "dns-remote",
+        "type": "udp",
+        "server": "1.1.1.1",
+        "detour": "proxy"
+      },
+      {
+        "tag": "dns-local",
+        "type": "local"
+      }
+    ],
+    "final": "dns-remote"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "H2 | Direct | 162.159.198.2 | 4500",
+        "H2 | Direct | 162.159.198.50 | 4500",
+        "H2 | Direct | 162.159.198.114 | 1701",
+        "H2 | Direct | 2606:4700:103::2 | 1701",
+        "H2 | Direct | 2606:4700:103:0:f9d2:b72d:b5c5:ded5 | 1701",
+        "H2 | Direct | 2606:4700:103:0:41c:a7f7:c441:88d7 | 443",
+        "H3 | Direct | 162.159.199.2 | 4443",
+        "H3 | Direct | 162.159.198.204 | 8095",
+        "H3 | Direct | 162.159.198.65 | 500",
+        "H3 | Direct | 2606:4700:103::2 | 4500",
+        "H3 | Direct | 2606:4700:103:0:266f:7c8b:6d4f:17ee | 500",
+        "H3 | Direct | 2606:4700:103:0:536d:f175:7dbb:54b4 | 443",
+        "H2 | Worker | 162.159.199.2 | 8095",
+        "H2 | Worker | 162.159.198.242 | 4500",
+        "H2 | Worker | 162.159.198.244 | 4443",
+        "H2 | Worker | 2606:4700:103::2 | 8443",
+        "H2 | Worker | 2606:4700:103:0:4dcf:eace:877c:81e | 500",
+        "H2 | Worker | 2606:4700:103:0:20e7:9bc8:a4c5:79c5 | 500",
+        "H3 | Worker | 162.159.199.2 | 8443",
+        "H3 | Worker | 162.159.198.83 | 443",
+        "H3 | Worker | 162.159.198.22 | 500",
+        "H3 | Worker | 2606:4700:104::2 | 500",
+        "H3 | Worker | 2606:4700:103:0:8c2e:bc99:66ba:9220 | 4500",
+        "H3 | Worker | 2606:4700:103:0:5cc4:923b:b873:9053 | 8443"
+      ],
+      "default": "H2 | Direct | 162.159.198.2 | 4500"
+    }
+  ],
+  "endpoints": [
+    {
+      "type": "masque",
+      "tag": "H2 | Direct | 162.159.198.2 | 4500",
+      "server": "162.159.198.2",
+      "server_port": 4500,
+      "private_key": "MHcCAQEEILoxyGYn3VzOiCtJyKuL23JqNE/gEUO4OxkOyAly/WAHoAoGCCqGSM49AwEHoUQDQgAE9b1k/8vXgEb28HAJEnK+SPHsK/pdbDNSEC5eFMUak0R4XVU0amQdQ4u4MR0h15Sw4IMhBpKlqYUrfPzp+GIHHQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ed1:b159:9c41:cee0:4ec0/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Direct | 162.159.198.50 | 4500",
+      "server": "162.159.198.50",
+      "server_port": 4500,
+      "private_key": "MHcCAQEEILoxyGYn3VzOiCtJyKuL23JqNE/gEUO4OxkOyAly/WAHoAoGCCqGSM49AwEHoUQDQgAE9b1k/8vXgEb28HAJEnK+SPHsK/pdbDNSEC5eFMUak0R4XVU0amQdQ4u4MR0h15Sw4IMhBpKlqYUrfPzp+GIHHQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ed1:b159:9c41:cee0:4ec0/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Direct | 162.159.198.114 | 1701",
+      "server": "162.159.198.114",
+      "server_port": 1701,
+      "private_key": "MHcCAQEEILoxyGYn3VzOiCtJyKuL23JqNE/gEUO4OxkOyAly/WAHoAoGCCqGSM49AwEHoUQDQgAE9b1k/8vXgEb28HAJEnK+SPHsK/pdbDNSEC5eFMUak0R4XVU0amQdQ4u4MR0h15Sw4IMhBpKlqYUrfPzp+GIHHQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ed1:b159:9c41:cee0:4ec0/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Direct | 2606:4700:103::2 | 1701",
+      "server": "2606:4700:103::2",
+      "server_port": 1701,
+      "private_key": "MHcCAQEEILoxyGYn3VzOiCtJyKuL23JqNE/gEUO4OxkOyAly/WAHoAoGCCqGSM49AwEHoUQDQgAE9b1k/8vXgEb28HAJEnK+SPHsK/pdbDNSEC5eFMUak0R4XVU0amQdQ4u4MR0h15Sw4IMhBpKlqYUrfPzp+GIHHQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ed1:b159:9c41:cee0:4ec0/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Direct | 2606:4700:103:0:f9d2:b72d:b5c5:ded5 | 1701",
+      "server": "2606:4700:103:0:f9d2:b72d:b5c5:ded5",
+      "server_port": 1701,
+      "private_key": "MHcCAQEEILoxyGYn3VzOiCtJyKuL23JqNE/gEUO4OxkOyAly/WAHoAoGCCqGSM49AwEHoUQDQgAE9b1k/8vXgEb28HAJEnK+SPHsK/pdbDNSEC5eFMUak0R4XVU0amQdQ4u4MR0h15Sw4IMhBpKlqYUrfPzp+GIHHQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ed1:b159:9c41:cee0:4ec0/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Direct | 2606:4700:103:0:41c:a7f7:c441:88d7 | 443",
+      "server": "2606:4700:103:0:41c:a7f7:c441:88d7",
+      "server_port": 443,
+      "private_key": "MHcCAQEEILoxyGYn3VzOiCtJyKuL23JqNE/gEUO4OxkOyAly/WAHoAoGCCqGSM49AwEHoUQDQgAE9b1k/8vXgEb28HAJEnK+SPHsK/pdbDNSEC5eFMUak0R4XVU0amQdQ4u4MR0h15Sw4IMhBpKlqYUrfPzp+GIHHQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ed1:b159:9c41:cee0:4ec0/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Direct | 162.159.199.2 | 4443",
+      "server": "162.159.199.2",
+      "server_port": 4443,
+      "private_key": "MHcCAQEEILoxyGYn3VzOiCtJyKuL23JqNE/gEUO4OxkOyAly/WAHoAoGCCqGSM49AwEHoUQDQgAE9b1k/8vXgEb28HAJEnK+SPHsK/pdbDNSEC5eFMUak0R4XVU0amQdQ4u4MR0h15Sw4IMhBpKlqYUrfPzp+GIHHQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ed1:b159:9c41:cee0:4ec0/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Direct | 162.159.198.204 | 8095",
+      "server": "162.159.198.204",
+      "server_port": 8095,
+      "private_key": "MHcCAQEEILoxyGYn3VzOiCtJyKuL23JqNE/gEUO4OxkOyAly/WAHoAoGCCqGSM49AwEHoUQDQgAE9b1k/8vXgEb28HAJEnK+SPHsK/pdbDNSEC5eFMUak0R4XVU0amQdQ4u4MR0h15Sw4IMhBpKlqYUrfPzp+GIHHQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ed1:b159:9c41:cee0:4ec0/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Direct | 162.159.198.65 | 500",
+      "server": "162.159.198.65",
+      "server_port": 500,
+      "private_key": "MHcCAQEEILoxyGYn3VzOiCtJyKuL23JqNE/gEUO4OxkOyAly/WAHoAoGCCqGSM49AwEHoUQDQgAE9b1k/8vXgEb28HAJEnK+SPHsK/pdbDNSEC5eFMUak0R4XVU0amQdQ4u4MR0h15Sw4IMhBpKlqYUrfPzp+GIHHQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ed1:b159:9c41:cee0:4ec0/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Direct | 2606:4700:103::2 | 4500",
+      "server": "2606:4700:103::2",
+      "server_port": 4500,
+      "private_key": "MHcCAQEEILoxyGYn3VzOiCtJyKuL23JqNE/gEUO4OxkOyAly/WAHoAoGCCqGSM49AwEHoUQDQgAE9b1k/8vXgEb28HAJEnK+SPHsK/pdbDNSEC5eFMUak0R4XVU0amQdQ4u4MR0h15Sw4IMhBpKlqYUrfPzp+GIHHQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ed1:b159:9c41:cee0:4ec0/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Direct | 2606:4700:103:0:266f:7c8b:6d4f:17ee | 500",
+      "server": "2606:4700:103:0:266f:7c8b:6d4f:17ee",
+      "server_port": 500,
+      "private_key": "MHcCAQEEILoxyGYn3VzOiCtJyKuL23JqNE/gEUO4OxkOyAly/WAHoAoGCCqGSM49AwEHoUQDQgAE9b1k/8vXgEb28HAJEnK+SPHsK/pdbDNSEC5eFMUak0R4XVU0amQdQ4u4MR0h15Sw4IMhBpKlqYUrfPzp+GIHHQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ed1:b159:9c41:cee0:4ec0/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Direct | 2606:4700:103:0:536d:f175:7dbb:54b4 | 443",
+      "server": "2606:4700:103:0:536d:f175:7dbb:54b4",
+      "server_port": 443,
+      "private_key": "MHcCAQEEILoxyGYn3VzOiCtJyKuL23JqNE/gEUO4OxkOyAly/WAHoAoGCCqGSM49AwEHoUQDQgAE9b1k/8vXgEb28HAJEnK+SPHsK/pdbDNSEC5eFMUak0R4XVU0amQdQ4u4MR0h15Sw4IMhBpKlqYUrfPzp+GIHHQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ed1:b159:9c41:cee0:4ec0/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Worker | 162.159.199.2 | 8095",
+      "server": "162.159.199.2",
+      "server_port": 8095,
+      "private_key": "MHcCAQEEIJU/EFGXi0w8tt5S6BTHIIqFMri8MeulPf8CZwWkO+4XoAoGCCqGSM49AwEHoUQDQgAE9jUhFdWrAmnOoR9bFM/nG+wmWo7HaVcFTmwveLb2Jqh/kYBJ0Vnq4VomdoK13S/U9bgboFELeJwNoXin4TY5+Q==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:82ba:8831:6baf:1b0d:edde/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Worker | 162.159.198.242 | 4500",
+      "server": "162.159.198.242",
+      "server_port": 4500,
+      "private_key": "MHcCAQEEIJU/EFGXi0w8tt5S6BTHIIqFMri8MeulPf8CZwWkO+4XoAoGCCqGSM49AwEHoUQDQgAE9jUhFdWrAmnOoR9bFM/nG+wmWo7HaVcFTmwveLb2Jqh/kYBJ0Vnq4VomdoK13S/U9bgboFELeJwNoXin4TY5+Q==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:82ba:8831:6baf:1b0d:edde/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Worker | 162.159.198.244 | 4443",
+      "server": "162.159.198.244",
+      "server_port": 4443,
+      "private_key": "MHcCAQEEIJU/EFGXi0w8tt5S6BTHIIqFMri8MeulPf8CZwWkO+4XoAoGCCqGSM49AwEHoUQDQgAE9jUhFdWrAmnOoR9bFM/nG+wmWo7HaVcFTmwveLb2Jqh/kYBJ0Vnq4VomdoK13S/U9bgboFELeJwNoXin4TY5+Q==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:82ba:8831:6baf:1b0d:edde/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Worker | 2606:4700:103::2 | 8443",
+      "server": "2606:4700:103::2",
+      "server_port": 8443,
+      "private_key": "MHcCAQEEIJU/EFGXi0w8tt5S6BTHIIqFMri8MeulPf8CZwWkO+4XoAoGCCqGSM49AwEHoUQDQgAE9jUhFdWrAmnOoR9bFM/nG+wmWo7HaVcFTmwveLb2Jqh/kYBJ0Vnq4VomdoK13S/U9bgboFELeJwNoXin4TY5+Q==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:82ba:8831:6baf:1b0d:edde/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Worker | 2606:4700:103:0:4dcf:eace:877c:81e | 500",
+      "server": "2606:4700:103:0:4dcf:eace:877c:81e",
+      "server_port": 500,
+      "private_key": "MHcCAQEEIJU/EFGXi0w8tt5S6BTHIIqFMri8MeulPf8CZwWkO+4XoAoGCCqGSM49AwEHoUQDQgAE9jUhFdWrAmnOoR9bFM/nG+wmWo7HaVcFTmwveLb2Jqh/kYBJ0Vnq4VomdoK13S/U9bgboFELeJwNoXin4TY5+Q==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:82ba:8831:6baf:1b0d:edde/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Worker | 2606:4700:103:0:20e7:9bc8:a4c5:79c5 | 500",
+      "server": "2606:4700:103:0:20e7:9bc8:a4c5:79c5",
+      "server_port": 500,
+      "private_key": "MHcCAQEEIJU/EFGXi0w8tt5S6BTHIIqFMri8MeulPf8CZwWkO+4XoAoGCCqGSM49AwEHoUQDQgAE9jUhFdWrAmnOoR9bFM/nG+wmWo7HaVcFTmwveLb2Jqh/kYBJ0Vnq4VomdoK13S/U9bgboFELeJwNoXin4TY5+Q==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:82ba:8831:6baf:1b0d:edde/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Worker | 162.159.199.2 | 8443",
+      "server": "162.159.199.2",
+      "server_port": 8443,
+      "private_key": "MHcCAQEEIJU/EFGXi0w8tt5S6BTHIIqFMri8MeulPf8CZwWkO+4XoAoGCCqGSM49AwEHoUQDQgAE9jUhFdWrAmnOoR9bFM/nG+wmWo7HaVcFTmwveLb2Jqh/kYBJ0Vnq4VomdoK13S/U9bgboFELeJwNoXin4TY5+Q==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:82ba:8831:6baf:1b0d:edde/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Worker | 162.159.198.83 | 443",
+      "server": "162.159.198.83",
+      "server_port": 443,
+      "private_key": "MHcCAQEEIJU/EFGXi0w8tt5S6BTHIIqFMri8MeulPf8CZwWkO+4XoAoGCCqGSM49AwEHoUQDQgAE9jUhFdWrAmnOoR9bFM/nG+wmWo7HaVcFTmwveLb2Jqh/kYBJ0Vnq4VomdoK13S/U9bgboFELeJwNoXin4TY5+Q==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:82ba:8831:6baf:1b0d:edde/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Worker | 162.159.198.22 | 500",
+      "server": "162.159.198.22",
+      "server_port": 500,
+      "private_key": "MHcCAQEEIJU/EFGXi0w8tt5S6BTHIIqFMri8MeulPf8CZwWkO+4XoAoGCCqGSM49AwEHoUQDQgAE9jUhFdWrAmnOoR9bFM/nG+wmWo7HaVcFTmwveLb2Jqh/kYBJ0Vnq4VomdoK13S/U9bgboFELeJwNoXin4TY5+Q==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:82ba:8831:6baf:1b0d:edde/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Worker | 2606:4700:104::2 | 500",
+      "server": "2606:4700:104::2",
+      "server_port": 500,
+      "private_key": "MHcCAQEEIJU/EFGXi0w8tt5S6BTHIIqFMri8MeulPf8CZwWkO+4XoAoGCCqGSM49AwEHoUQDQgAE9jUhFdWrAmnOoR9bFM/nG+wmWo7HaVcFTmwveLb2Jqh/kYBJ0Vnq4VomdoK13S/U9bgboFELeJwNoXin4TY5+Q==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:82ba:8831:6baf:1b0d:edde/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Worker | 2606:4700:103:0:8c2e:bc99:66ba:9220 | 4500",
+      "server": "2606:4700:103:0:8c2e:bc99:66ba:9220",
+      "server_port": 4500,
+      "private_key": "MHcCAQEEIJU/EFGXi0w8tt5S6BTHIIqFMri8MeulPf8CZwWkO+4XoAoGCCqGSM49AwEHoUQDQgAE9jUhFdWrAmnOoR9bFM/nG+wmWo7HaVcFTmwveLb2Jqh/kYBJ0Vnq4VomdoK13S/U9bgboFELeJwNoXin4TY5+Q==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:82ba:8831:6baf:1b0d:edde/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Worker | 2606:4700:103:0:5cc4:923b:b873:9053 | 8443",
+      "server": "2606:4700:103:0:5cc4:923b:b873:9053",
+      "server_port": 8443,
+      "private_key": "MHcCAQEEIJU/EFGXi0w8tt5S6BTHIIqFMri8MeulPf8CZwWkO+4XoAoGCCqGSM49AwEHoUQDQgAE9jUhFdWrAmnOoR9bFM/nG+wmWo7HaVcFTmwveLb2Jqh/kYBJ0Vnq4VomdoK13S/U9bgboFELeJwNoXin4TY5+Q==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:82ba:8831:6baf:1b0d:edde/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "action": "sniff"
+      },
+      {
+        "action": "hijack-dns",
+        "protocol": "dns"
+      },
+      {
+        "action": "route",
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy",
+    "default_domain_resolver": "dns-local"
+  }
+}
