@@ -1,0 +1,1110 @@
+{
+  "Throne": [
+    "Keep your client and its core up to date; some versions may not support MASQUE",
+    "Use MASQUE with official endpoints only",
+    "For technical research only. Delete the config after 24 hours"
+  ],
+  "log": {
+    "level": "info"
+  },
+  "dns": {
+    "servers": [
+      {
+        "tag": "dns-remote",
+        "type": "udp",
+        "server": "1.1.1.1",
+        "detour": "proxy"
+      },
+      {
+        "tag": "dns-local",
+        "type": "local"
+      }
+    ],
+    "final": "dns-remote"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "H2 | TGJU | 162.159.198.179 | 500",
+        "H3 | TGJU | 162.159.198.183 | 443",
+        "H2 | Cloudflare website | 162.159.198.252 | 8443",
+        "H3 | Cloudflare website | 162.159.198.107 | 8443",
+        "H2 | Steam repo | 162.159.198.240 | 1701",
+        "H3 | Steam repo | 162.159.198.50 | 8095",
+        "H2 | Activision | 162.159.198.101 | 443",
+        "H3 | Activision | 162.159.198.23 | 4500",
+        "H2 | Steam store | 162.159.198.50 | 500",
+        "H3 | Steam store | 162.159.198.237 | 4500",
+        "H2 | Dynu | 162.159.198.111 | 8095",
+        "H3 | Dynu | 162.159.198.160 | 4443",
+        "H2 | Cloudflare speed test | 162.159.198.148 | 8095",
+        "H3 | Cloudflare speed test | 162.159.198.179 | 8095",
+        "H2 | Cloudflare CDN | 162.159.198.92 | 1701",
+        "H3 | Cloudflare CDN | 162.159.198.199 | 4443",
+        "H2 | Cloudflare developers | 162.159.198.9 | 8095",
+        "H3 | Cloudflare developers | 162.159.198.220 | 8443",
+        "H2 | Cloudflare research | 162.159.198.35 | 4443",
+        "H3 | Cloudflare research | 162.159.198.7 | 443",
+        "H2 | MASQUE default | 162.159.198.112 | 1701",
+        "H3 | MASQUE default | 162.159.198.128 | 8443",
+        "H2 | DeepSeek | 162.159.198.116 | 4443",
+        "H3 | DeepSeek | 162.159.198.7 | 1701",
+        "H2 | SpeedTest | 162.159.198.169 | 4443",
+        "H3 | SpeedTest | 162.159.198.218 | 8095",
+        "H2 | ZeroTrust default | 162.159.198.182 | 4443",
+        "H3 | ZeroTrust default | 162.159.198.241 | 500",
+        "H2 | Microsoft | 162.159.198.134 | 4500",
+        "H3 | Microsoft | 162.159.198.176 | 500",
+        "H2 | Apple | 162.159.198.132 | 4500",
+        "H3 | Apple | 162.159.198.200 | 4443",
+        "H2 | Bing | 162.159.198.193 | 500",
+        "H3 | Bing | 162.159.198.20 | 8095",
+        "H2 | Oracle | 162.159.198.91 | 443",
+        "H3 | Oracle | 162.159.198.169 | 8443",
+        "H2 | Moonshot (Kimi) | 162.159.198.123 | 500",
+        "H3 | Moonshot (Kimi) | 162.159.198.80 | 443",
+        "H2 | University of Macau | 162.159.198.174 | 8443",
+        "H3 | University of Macau | 162.159.198.70 | 4500",
+        "H2 | HKU | 162.159.198.232 | 500",
+        "H3 | HKU | 162.159.198.13 | 443",
+        "H2 | NTU Singapore | 162.159.198.145 | 4500",
+        "H3 | NTU Singapore | 162.159.198.70 | 1701",
+        "H2 | Oxford | 162.159.198.32 | 4500",
+        "H3 | Oxford | 162.159.198.192 | 8095",
+        "H2 | Harvard | 162.159.198.129 | 4443",
+        "H3 | Harvard | 162.159.198.140 | 8443",
+        "H2 | MIT | 162.159.198.63 | 4443",
+        "H3 | MIT | 162.159.198.112 | 4500",
+        "H2 | Stanford | 162.159.198.95 | 4443",
+        "H3 | Stanford | 162.159.198.145 | 500",
+        "H2 | CDN | 162.159.198.246 | 8095",
+        "H3 | CDN | 162.159.198.109 | 4443",
+        "H2 | VISA China | 162.159.198.230 | 4500",
+        "H3 | VISA China | 162.159.198.141 | 4443",
+        "H2 | VISA US | 162.159.198.36 | 1701",
+        "H3 | VISA US | 162.159.198.4 | 443"
+      ],
+      "default": "H2 | TGJU | 162.159.198.179 | 500"
+    }
+  ],
+  "endpoints": [
+    {
+      "type": "masque",
+      "tag": "H2 | TGJU | 162.159.198.179 | 500",
+      "server": "162.159.198.179",
+      "server_port": 500,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "tgju.org"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | TGJU | 162.159.198.183 | 443",
+      "server": "162.159.198.183",
+      "server_port": 443,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "tgju.org"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Cloudflare website | 162.159.198.252 | 8443",
+      "server": "162.159.198.252",
+      "server_port": 8443,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Cloudflare website | 162.159.198.107 | 8443",
+      "server": "162.159.198.107",
+      "server_port": 8443,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Steam repo | 162.159.198.240 | 1701",
+      "server": "162.159.198.240",
+      "server_port": 1701,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "repo.steampowered.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Steam repo | 162.159.198.50 | 8095",
+      "server": "162.159.198.50",
+      "server_port": 8095,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "repo.steampowered.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Activision | 162.159.198.101 | 443",
+      "server": "162.159.198.101",
+      "server_port": 443,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "profile.activision.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Activision | 162.159.198.23 | 4500",
+      "server": "162.159.198.23",
+      "server_port": 4500,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "profile.activision.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Steam store | 162.159.198.50 | 500",
+      "server": "162.159.198.50",
+      "server_port": 500,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "store.steampowered.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Steam store | 162.159.198.237 | 4500",
+      "server": "162.159.198.237",
+      "server_port": 4500,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "store.steampowered.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Dynu | 162.159.198.111 | 8095",
+      "server": "162.159.198.111",
+      "server_port": 8095,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "dynu.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Dynu | 162.159.198.160 | 4443",
+      "server": "162.159.198.160",
+      "server_port": 4443,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "dynu.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Cloudflare speed test | 162.159.198.148 | 8095",
+      "server": "162.159.198.148",
+      "server_port": 8095,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "speed.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Cloudflare speed test | 162.159.198.179 | 8095",
+      "server": "162.159.198.179",
+      "server_port": 8095,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "speed.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Cloudflare CDN | 162.159.198.92 | 1701",
+      "server": "162.159.198.92",
+      "server_port": 1701,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "cdnjs.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Cloudflare CDN | 162.159.198.199 | 4443",
+      "server": "162.159.198.199",
+      "server_port": 4443,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "cdnjs.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Cloudflare developers | 162.159.198.9 | 8095",
+      "server": "162.159.198.9",
+      "server_port": 8095,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.dev"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Cloudflare developers | 162.159.198.220 | 8443",
+      "server": "162.159.198.220",
+      "server_port": 8443,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.dev"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Cloudflare research | 162.159.198.35 | 4443",
+      "server": "162.159.198.35",
+      "server_port": 4443,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "research.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Cloudflare research | 162.159.198.7 | 443",
+      "server": "162.159.198.7",
+      "server_port": 443,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "research.cloudflare.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | MASQUE default | 162.159.198.112 | 1701",
+      "server": "162.159.198.112",
+      "server_port": 1701,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "consumer-masque.cloudflareclient.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | MASQUE default | 162.159.198.128 | 8443",
+      "server": "162.159.198.128",
+      "server_port": 8443,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "consumer-masque.cloudflareclient.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | DeepSeek | 162.159.198.116 | 4443",
+      "server": "162.159.198.116",
+      "server_port": 4443,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.deepseek.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | DeepSeek | 162.159.198.7 | 1701",
+      "server": "162.159.198.7",
+      "server_port": 1701,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.deepseek.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | SpeedTest | 162.159.198.169 | 4443",
+      "server": "162.159.198.169",
+      "server_port": 4443,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.speedtest.net"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | SpeedTest | 162.159.198.218 | 8095",
+      "server": "162.159.198.218",
+      "server_port": 8095,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.speedtest.net"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | ZeroTrust default | 162.159.198.182 | 4443",
+      "server": "162.159.198.182",
+      "server_port": 4443,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "zt-masque.cloudflareclient.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | ZeroTrust default | 162.159.198.241 | 500",
+      "server": "162.159.198.241",
+      "server_port": 500,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "zt-masque.cloudflareclient.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Microsoft | 162.159.198.134 | 4500",
+      "server": "162.159.198.134",
+      "server_port": 4500,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Microsoft | 162.159.198.176 | 500",
+      "server": "162.159.198.176",
+      "server_port": 500,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Apple | 162.159.198.132 | 4500",
+      "server": "162.159.198.132",
+      "server_port": 4500,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Apple | 162.159.198.200 | 4443",
+      "server": "162.159.198.200",
+      "server_port": 4443,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Bing | 162.159.198.193 | 500",
+      "server": "162.159.198.193",
+      "server_port": 500,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Bing | 162.159.198.20 | 8095",
+      "server": "162.159.198.20",
+      "server_port": 8095,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Oracle | 162.159.198.91 | 443",
+      "server": "162.159.198.91",
+      "server_port": 443,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.oracle.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Oracle | 162.159.198.169 | 8443",
+      "server": "162.159.198.169",
+      "server_port": 8443,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.oracle.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Moonshot (Kimi) | 162.159.198.123 | 500",
+      "server": "162.159.198.123",
+      "server_port": 500,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.kimi.ai"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Moonshot (Kimi) | 162.159.198.80 | 443",
+      "server": "162.159.198.80",
+      "server_port": 443,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.kimi.ai"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | University of Macau | 162.159.198.174 | 8443",
+      "server": "162.159.198.174",
+      "server_port": 8443,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.um.edu.mo"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | University of Macau | 162.159.198.70 | 4500",
+      "server": "162.159.198.70",
+      "server_port": 4500,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.um.edu.mo"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | HKU | 162.159.198.232 | 500",
+      "server": "162.159.198.232",
+      "server_port": 500,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hku.hk"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | HKU | 162.159.198.13 | 443",
+      "server": "162.159.198.13",
+      "server_port": 443,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hku.hk"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | NTU Singapore | 162.159.198.145 | 4500",
+      "server": "162.159.198.145",
+      "server_port": 4500,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ntu.edu.sg"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | NTU Singapore | 162.159.198.70 | 1701",
+      "server": "162.159.198.70",
+      "server_port": 1701,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ntu.edu.sg"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Oxford | 162.159.198.32 | 4500",
+      "server": "162.159.198.32",
+      "server_port": 4500,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ox.ac.uk"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Oxford | 162.159.198.192 | 8095",
+      "server": "162.159.198.192",
+      "server_port": 8095,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ox.ac.uk"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Harvard | 162.159.198.129 | 4443",
+      "server": "162.159.198.129",
+      "server_port": 4443,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.harvard.edu"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Harvard | 162.159.198.140 | 8443",
+      "server": "162.159.198.140",
+      "server_port": 8443,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.harvard.edu"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | MIT | 162.159.198.63 | 4443",
+      "server": "162.159.198.63",
+      "server_port": 4443,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.mit.edu"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | MIT | 162.159.198.112 | 4500",
+      "server": "162.159.198.112",
+      "server_port": 4500,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.mit.edu"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Stanford | 162.159.198.95 | 4443",
+      "server": "162.159.198.95",
+      "server_port": 4443,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.stanford.edu"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Stanford | 162.159.198.145 | 500",
+      "server": "162.159.198.145",
+      "server_port": 500,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.stanford.edu"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | CDN | 162.159.198.246 | 8095",
+      "server": "162.159.198.246",
+      "server_port": 8095,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.jsdelivr.net"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | CDN | 162.159.198.109 | 4443",
+      "server": "162.159.198.109",
+      "server_port": 4443,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.jsdelivr.net"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | VISA China | 162.159.198.230 | 4500",
+      "server": "162.159.198.230",
+      "server_port": 4500,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.visa.cn"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | VISA China | 162.159.198.141 | 4443",
+      "server": "162.159.198.141",
+      "server_port": 4443,
+      "private_key": "MHcCAQEEIGxZDSNA7llsZRZcZlY9XaodHRx9xxf9JisgJMja+YgYoAoGCCqGSM49AwEHoUQDQgAEcyXENUVPHjnA1oiGZnAJa2lkVbIDlKkOmyZ2mCzWL91q8HtoYhSTaEWIdyyhIc4stdvx8uyv3wonTiuBEAmLUA==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:8ac0:8393:b915:f4a2:4af3/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "www.visa.cn"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | VISA US | 162.159.198.36 | 1701",
+      "server": "162.159.198.36",
+      "server_port": 1701,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "visa.com"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | VISA US | 162.159.198.4 | 443",
+      "server": "162.159.198.4",
+      "server_port": 443,
+      "private_key": "MHcCAQEEIGK+F4Zb/rlSQQqbosOEcRmiSL2Fco4BB7JdZBnUno//oAoGCCqGSM49AwEHoUQDQgAEUmFfTgpaFK72rAcOdHhaeP43+3vgdNLdoczC/7NNRfIJ9ypMF34pb5qJ+0ZP8krxb1jYer4SYqCkNgm0qo6eZQ==",
+      "peer_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+      "mtu": 1280,
+      "address": [
+        "172.16.0.2/32",
+        "2606:4700:110:81f3:7de6:1885:d4d6:18a4/128"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "visa.com"
+      }
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "action": "sniff"
+      },
+      {
+        "action": "hijack-dns",
+        "protocol": "dns"
+      },
+      {
+        "action": "route",
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy",
+    "default_domain_resolver": "dns-local"
+  }
+}
