@@ -1,0 +1,488 @@
+# Generated - 2026/12/26 04:37:57 UTC
+# Needs a Mihomo core with MASQUE support (keep the core up to date)
+
+mode: rule
+allow-lan: true
+mixed-port: 7890
+bind-address: '*'
+ipv6: true
+unified-delay: true
+tcp-concurrent: true
+log-level: info
+global-ua: clash.meta
+
+geodata-mode: true
+geox-url:
+  geoip: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.dat"
+  geosite: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat"
+geo-auto-update: true
+geo-update-interval: 24
+
+profile:
+  store-selected: true
+  store-fake-ip: true
+
+sniffer:
+  enable: true
+  sniff:
+    HTTP:
+      ports: [80, 8080-8880]
+      override-destination: true
+    TLS:
+      ports: [443, 8443]
+    QUIC:
+      ports: [443, 8443]
+
+dns:
+  enable: true
+  ipv6: true
+  listen: 0.0.0.0:1053
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+    - geosite:private
+    - geosite:category-ir
+    - "*.lan"
+    - "*.local"
+    - "*.arpa"
+    - localhost
+  use-hosts: true
+  respect-rules: true
+  default-nameserver:
+    - 1.1.1.1
+    - 8.8.8.8
+  nameserver:
+    - https://cloudflare-dns.com/dns-query
+    - https://dns.google/dns-query
+  nameserver-policy:
+    "geosite:category-ir":
+      - system
+    "geosite:geolocation-!cn":
+      - https://cloudflare-dns.com/dns-query#proxy=Proxy-Select
+      - https://dns.google/dns-query#proxy=Proxy-Select
+  proxy-server-nameserver:
+    - system
+    - 1.1.1.1
+
+proxy-groups:
+  - name: Proxy-Select
+    type: select
+    proxies: [Endpoint-Auto, Endpoint-Manual, Endpoint-Failover, DIRECT]
+  - name: Endpoint-Auto
+    type: url-test
+    url: https://cloudflare.com/cdn-cgi/trace
+    interval: 300
+    tolerance: 30
+    proxies: ["H2 | Direct | 162.159.198.2 | 8095", "H2 | Direct | 162.159.198.67 | 8443", "H2 | Direct | 162.159.198.112 | 443", "H2 | Direct | 2606:4700:104::2 | 1701", "H2 | Direct | 2606:4700:103:0:e5fa:b0ed:ffa:cf01 | 443", "H2 | Direct | 2606:4700:103:0:a08c:6463:a193:e644 | 8443", "H3 | Direct | 162.159.198.2 | 8095", "H3 | Direct | 162.159.198.19 | 8443", "H3 | Direct | 162.159.198.231 | 500", "H3 | Direct | 2606:4700:103::2 | 443", "H3 | Direct | 2606:4700:103:0:2591:7372:bee:6f9b | 8095", "H3 | Direct | 2606:4700:103:0:6a0f:468:7a3d:15cd | 500", "H2 | Worker | 162.159.199.2 | 8443", "H2 | Worker | 162.159.198.34 | 8443", "H2 | Worker | 162.159.198.87 | 8095", "H2 | Worker | 2606:4700:104::2 | 443", "H2 | Worker | 2606:4700:103:0:6eb4:2bbe:d3a3:ef6b | 1701", "H2 | Worker | 2606:4700:103:0:7e33:95d4:94d9:ba03 | 443", "H3 | Worker | 162.159.198.2 | 8443", "H3 | Worker | 162.159.198.9 | 4443", "H3 | Worker | 162.159.198.149 | 4443", "H3 | Worker | 2606:4700:103::2 | 4443", "H3 | Worker | 2606:4700:103:0:ebaa:fd9a:fc2d:9cbe | 500", "H3 | Worker | 2606:4700:103:0:dc3a:7abb:4ca7:1f6d | 4443"]
+  - name: Endpoint-Failover
+    type: fallback
+    url: https://cloudflare.com/cdn-cgi/trace
+    interval: 300
+    proxies: ["H2 | Direct | 162.159.198.2 | 8095", "H2 | Direct | 162.159.198.67 | 8443", "H2 | Direct | 162.159.198.112 | 443", "H2 | Direct | 2606:4700:104::2 | 1701", "H2 | Direct | 2606:4700:103:0:e5fa:b0ed:ffa:cf01 | 443", "H2 | Direct | 2606:4700:103:0:a08c:6463:a193:e644 | 8443", "H3 | Direct | 162.159.198.2 | 8095", "H3 | Direct | 162.159.198.19 | 8443", "H3 | Direct | 162.159.198.231 | 500", "H3 | Direct | 2606:4700:103::2 | 443", "H3 | Direct | 2606:4700:103:0:2591:7372:bee:6f9b | 8095", "H3 | Direct | 2606:4700:103:0:6a0f:468:7a3d:15cd | 500", "H2 | Worker | 162.159.199.2 | 8443", "H2 | Worker | 162.159.198.34 | 8443", "H2 | Worker | 162.159.198.87 | 8095", "H2 | Worker | 2606:4700:104::2 | 443", "H2 | Worker | 2606:4700:103:0:6eb4:2bbe:d3a3:ef6b | 1701", "H2 | Worker | 2606:4700:103:0:7e33:95d4:94d9:ba03 | 443", "H3 | Worker | 162.159.198.2 | 8443", "H3 | Worker | 162.159.198.9 | 4443", "H3 | Worker | 162.159.198.149 | 4443", "H3 | Worker | 2606:4700:103::2 | 4443", "H3 | Worker | 2606:4700:103:0:ebaa:fd9a:fc2d:9cbe | 500", "H3 | Worker | 2606:4700:103:0:dc3a:7abb:4ca7:1f6d | 4443"]
+  - name: Endpoint-Manual
+    type: select
+    proxies: ["H2 | Direct | 162.159.198.2 | 8095", "H2 | Direct | 162.159.198.67 | 8443", "H2 | Direct | 162.159.198.112 | 443", "H2 | Direct | 2606:4700:104::2 | 1701", "H2 | Direct | 2606:4700:103:0:e5fa:b0ed:ffa:cf01 | 443", "H2 | Direct | 2606:4700:103:0:a08c:6463:a193:e644 | 8443", "H3 | Direct | 162.159.198.2 | 8095", "H3 | Direct | 162.159.198.19 | 8443", "H3 | Direct | 162.159.198.231 | 500", "H3 | Direct | 2606:4700:103::2 | 443", "H3 | Direct | 2606:4700:103:0:2591:7372:bee:6f9b | 8095", "H3 | Direct | 2606:4700:103:0:6a0f:468:7a3d:15cd | 500", "H2 | Worker | 162.159.199.2 | 8443", "H2 | Worker | 162.159.198.34 | 8443", "H2 | Worker | 162.159.198.87 | 8095", "H2 | Worker | 2606:4700:104::2 | 443", "H2 | Worker | 2606:4700:103:0:6eb4:2bbe:d3a3:ef6b | 1701", "H2 | Worker | 2606:4700:103:0:7e33:95d4:94d9:ba03 | 443", "H3 | Worker | 162.159.198.2 | 8443", "H3 | Worker | 162.159.198.9 | 4443", "H3 | Worker | 162.159.198.149 | 4443", "H3 | Worker | 2606:4700:103::2 | 4443", "H3 | Worker | 2606:4700:103:0:ebaa:fd9a:fc2d:9cbe | 500", "H3 | Worker | 2606:4700:103:0:dc3a:7abb:4ca7:1f6d | 4443"]
+
+rules:
+  - GEOSITE,private,DIRECT
+  - GEOIP,private,DIRECT,no-resolve
+  - GEOSITE,category-ir,DIRECT
+  - GEOIP,IR,DIRECT,no-resolve
+  - MATCH,Proxy-Select
+
+proxies:
+  - name: "H2 | Direct | 162.159.198.2 | 8095"
+    type: masque
+    server: "162.159.198.2"
+    port: 8095
+    private-key: "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:80b7:4bed:6360:5cc8:f036
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+    network: h2
+
+  - name: "H2 | Direct | 162.159.198.67 | 8443"
+    type: masque
+    server: "162.159.198.67"
+    port: 8443
+    private-key: "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:80b7:4bed:6360:5cc8:f036
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+    network: h2
+
+  - name: "H2 | Direct | 162.159.198.112 | 443"
+    type: masque
+    server: "162.159.198.112"
+    port: 443
+    private-key: "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:80b7:4bed:6360:5cc8:f036
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+    network: h2
+
+  - name: "H2 | Direct | 2606:4700:104::2 | 1701"
+    type: masque
+    server: "2606:4700:104::2"
+    port: 1701
+    private-key: "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:80b7:4bed:6360:5cc8:f036
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+    network: h2
+
+  - name: "H2 | Direct | 2606:4700:103:0:e5fa:b0ed:ffa:cf01 | 443"
+    type: masque
+    server: "2606:4700:103:0:e5fa:b0ed:ffa:cf01"
+    port: 443
+    private-key: "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:80b7:4bed:6360:5cc8:f036
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+    network: h2
+
+  - name: "H2 | Direct | 2606:4700:103:0:a08c:6463:a193:e644 | 8443"
+    type: masque
+    server: "2606:4700:103:0:a08c:6463:a193:e644"
+    port: 8443
+    private-key: "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:80b7:4bed:6360:5cc8:f036
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+    network: h2
+
+  - name: "H3 | Direct | 162.159.198.2 | 8095"
+    type: masque
+    server: "162.159.198.2"
+    port: 8095
+    private-key: "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:80b7:4bed:6360:5cc8:f036
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+
+  - name: "H3 | Direct | 162.159.198.19 | 8443"
+    type: masque
+    server: "162.159.198.19"
+    port: 8443
+    private-key: "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:80b7:4bed:6360:5cc8:f036
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+
+  - name: "H3 | Direct | 162.159.198.231 | 500"
+    type: masque
+    server: "162.159.198.231"
+    port: 500
+    private-key: "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:80b7:4bed:6360:5cc8:f036
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+
+  - name: "H3 | Direct | 2606:4700:103::2 | 443"
+    type: masque
+    server: "2606:4700:103::2"
+    port: 443
+    private-key: "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:80b7:4bed:6360:5cc8:f036
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+
+  - name: "H3 | Direct | 2606:4700:103:0:2591:7372:bee:6f9b | 8095"
+    type: masque
+    server: "2606:4700:103:0:2591:7372:bee:6f9b"
+    port: 8095
+    private-key: "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:80b7:4bed:6360:5cc8:f036
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+
+  - name: "H3 | Direct | 2606:4700:103:0:6a0f:468:7a3d:15cd | 500"
+    type: masque
+    server: "2606:4700:103:0:6a0f:468:7a3d:15cd"
+    port: 500
+    private-key: "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:80b7:4bed:6360:5cc8:f036
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+
+  - name: "H2 | Worker | 162.159.199.2 | 8443"
+    type: masque
+    server: "162.159.199.2"
+    port: 8443
+    private-key: "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8036:bd51:c183:eea5:9902
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+    network: h2
+
+  - name: "H2 | Worker | 162.159.198.34 | 8443"
+    type: masque
+    server: "162.159.198.34"
+    port: 8443
+    private-key: "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8036:bd51:c183:eea5:9902
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+    network: h2
+
+  - name: "H2 | Worker | 162.159.198.87 | 8095"
+    type: masque
+    server: "162.159.198.87"
+    port: 8095
+    private-key: "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8036:bd51:c183:eea5:9902
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+    network: h2
+
+  - name: "H2 | Worker | 2606:4700:104::2 | 443"
+    type: masque
+    server: "2606:4700:104::2"
+    port: 443
+    private-key: "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8036:bd51:c183:eea5:9902
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+    network: h2
+
+  - name: "H2 | Worker | 2606:4700:103:0:6eb4:2bbe:d3a3:ef6b | 1701"
+    type: masque
+    server: "2606:4700:103:0:6eb4:2bbe:d3a3:ef6b"
+    port: 1701
+    private-key: "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8036:bd51:c183:eea5:9902
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+    network: h2
+
+  - name: "H2 | Worker | 2606:4700:103:0:7e33:95d4:94d9:ba03 | 443"
+    type: masque
+    server: "2606:4700:103:0:7e33:95d4:94d9:ba03"
+    port: 443
+    private-key: "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8036:bd51:c183:eea5:9902
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+    network: h2
+
+  - name: "H3 | Worker | 162.159.198.2 | 8443"
+    type: masque
+    server: "162.159.198.2"
+    port: 8443
+    private-key: "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8036:bd51:c183:eea5:9902
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+
+  - name: "H3 | Worker | 162.159.198.9 | 4443"
+    type: masque
+    server: "162.159.198.9"
+    port: 4443
+    private-key: "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8036:bd51:c183:eea5:9902
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+
+  - name: "H3 | Worker | 162.159.198.149 | 4443"
+    type: masque
+    server: "162.159.198.149"
+    port: 4443
+    private-key: "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8036:bd51:c183:eea5:9902
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+
+  - name: "H3 | Worker | 2606:4700:103::2 | 4443"
+    type: masque
+    server: "2606:4700:103::2"
+    port: 4443
+    private-key: "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8036:bd51:c183:eea5:9902
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+
+  - name: "H3 | Worker | 2606:4700:103:0:ebaa:fd9a:fc2d:9cbe | 500"
+    type: masque
+    server: "2606:4700:103:0:ebaa:fd9a:fc2d:9cbe"
+    port: 500
+    private-key: "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8036:bd51:c183:eea5:9902
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com
+
+  - name: "H3 | Worker | 2606:4700:103:0:dc3a:7abb:4ca7:1f6d | 4443"
+    type: masque
+    server: "2606:4700:103:0:dc3a:7abb:4ca7:1f6d"
+    port: 4443
+    private-key: "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8036:bd51:c183:eea5:9902
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: www.cloudflare.com

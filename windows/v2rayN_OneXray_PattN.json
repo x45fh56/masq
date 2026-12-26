@@ -1,0 +1,780 @@
+{
+  "_v2rayN | OneXray | PattN": [
+    "Keep your client and its core up to date; some versions may not support MASQUE",
+    "Use MASQUE with official endpoints only",
+    "For technical research only. Delete the config after 24 hours"
+  ],
+  "log": {
+    "loglevel": "warning"
+  },
+  "outbounds": [
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "162.159.198.2",
+        "port": 8095,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:80b7:4bed:6360:5cc8:f036/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h2"
+          ]
+        }
+      },
+      "tag": "H2 | Direct | 162.159.198.2 | 8095"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "162.159.198.67",
+        "port": 8443,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:80b7:4bed:6360:5cc8:f036/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h2"
+          ]
+        }
+      },
+      "tag": "H2 | Direct | 162.159.198.67 | 8443"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "162.159.198.112",
+        "port": 443,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:80b7:4bed:6360:5cc8:f036/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h2"
+          ]
+        }
+      },
+      "tag": "H2 | Direct | 162.159.198.112 | 443"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "2606:4700:104::2",
+        "port": 1701,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:80b7:4bed:6360:5cc8:f036/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h2"
+          ]
+        }
+      },
+      "tag": "H2 | Direct | 2606:4700:104::2 | 1701"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "2606:4700:103:0:e5fa:b0ed:ffa:cf01",
+        "port": 443,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:80b7:4bed:6360:5cc8:f036/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h2"
+          ]
+        }
+      },
+      "tag": "H2 | Direct | 2606:4700:103:0:e5fa:b0ed:ffa:cf01 | 443"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "2606:4700:103:0:a08c:6463:a193:e644",
+        "port": 8443,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:80b7:4bed:6360:5cc8:f036/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h2"
+          ]
+        }
+      },
+      "tag": "H2 | Direct | 2606:4700:103:0:a08c:6463:a193:e644 | 8443"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "162.159.198.2",
+        "port": 8095,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:80b7:4bed:6360:5cc8:f036/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h3"
+          ]
+        }
+      },
+      "tag": "H3 | Direct | 162.159.198.2 | 8095"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "162.159.198.19",
+        "port": 8443,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:80b7:4bed:6360:5cc8:f036/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h3"
+          ]
+        }
+      },
+      "tag": "H3 | Direct | 162.159.198.19 | 8443"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "162.159.198.231",
+        "port": 500,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:80b7:4bed:6360:5cc8:f036/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h3"
+          ]
+        }
+      },
+      "tag": "H3 | Direct | 162.159.198.231 | 500"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "2606:4700:103::2",
+        "port": 443,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:80b7:4bed:6360:5cc8:f036/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h3"
+          ]
+        }
+      },
+      "tag": "H3 | Direct | 2606:4700:103::2 | 443"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "2606:4700:103:0:2591:7372:bee:6f9b",
+        "port": 8095,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:80b7:4bed:6360:5cc8:f036/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h3"
+          ]
+        }
+      },
+      "tag": "H3 | Direct | 2606:4700:103:0:2591:7372:bee:6f9b | 8095"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "2606:4700:103:0:6a0f:468:7a3d:15cd",
+        "port": 500,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEILT8rlWtRwNk1AdVhFH9YolvqELW16YT3blWbRvm7J+WoAoGCCqGSM49AwEHoUQDQgAEs+Up1He2tL5KkJmNHIRL9uGUxOKZhmbwRLMV4YdXIzrt/E101YmYFaN2SquohlxZMx5RDjzdjCULd+7mcgsnIw==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:80b7:4bed:6360:5cc8:f036/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h3"
+          ]
+        }
+      },
+      "tag": "H3 | Direct | 2606:4700:103:0:6a0f:468:7a3d:15cd | 500"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "162.159.199.2",
+        "port": 8443,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:8036:bd51:c183:eea5:9902/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h2"
+          ]
+        }
+      },
+      "tag": "H2 | Worker | 162.159.199.2 | 8443"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "162.159.198.34",
+        "port": 8443,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:8036:bd51:c183:eea5:9902/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h2"
+          ]
+        }
+      },
+      "tag": "H2 | Worker | 162.159.198.34 | 8443"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "162.159.198.87",
+        "port": 8095,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:8036:bd51:c183:eea5:9902/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h2"
+          ]
+        }
+      },
+      "tag": "H2 | Worker | 162.159.198.87 | 8095"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "2606:4700:104::2",
+        "port": 443,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:8036:bd51:c183:eea5:9902/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h2"
+          ]
+        }
+      },
+      "tag": "H2 | Worker | 2606:4700:104::2 | 443"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "2606:4700:103:0:6eb4:2bbe:d3a3:ef6b",
+        "port": 1701,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:8036:bd51:c183:eea5:9902/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h2"
+          ]
+        }
+      },
+      "tag": "H2 | Worker | 2606:4700:103:0:6eb4:2bbe:d3a3:ef6b | 1701"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "2606:4700:103:0:7e33:95d4:94d9:ba03",
+        "port": 443,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:8036:bd51:c183:eea5:9902/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h2"
+          ]
+        }
+      },
+      "tag": "H2 | Worker | 2606:4700:103:0:7e33:95d4:94d9:ba03 | 443"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "162.159.198.2",
+        "port": 8443,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:8036:bd51:c183:eea5:9902/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h3"
+          ]
+        }
+      },
+      "tag": "H3 | Worker | 162.159.198.2 | 8443"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "162.159.198.9",
+        "port": 4443,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:8036:bd51:c183:eea5:9902/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h3"
+          ]
+        }
+      },
+      "tag": "H3 | Worker | 162.159.198.9 | 4443"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "162.159.198.149",
+        "port": 4443,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:8036:bd51:c183:eea5:9902/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h3"
+          ]
+        }
+      },
+      "tag": "H3 | Worker | 162.159.198.149 | 4443"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "2606:4700:103::2",
+        "port": 4443,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:8036:bd51:c183:eea5:9902/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h3"
+          ]
+        }
+      },
+      "tag": "H3 | Worker | 2606:4700:103::2 | 4443"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "2606:4700:103:0:ebaa:fd9a:fc2d:9cbe",
+        "port": 500,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:8036:bd51:c183:eea5:9902/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h3"
+          ]
+        }
+      },
+      "tag": "H3 | Worker | 2606:4700:103:0:ebaa:fd9a:fc2d:9cbe | 500"
+    },
+    {
+      "protocol": "masque",
+      "settings": {
+        "address": "2606:4700:103:0:dc3a:7abb:4ca7:1f6d",
+        "port": 4443,
+        "remoteDNS": [
+          "1.1.1.1",
+          "8.8.8.8"
+        ]
+      },
+      "streamSettings": {
+        "method": "masque",
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "MHcCAQEEIDLYKvoQJ6mAO27prJ2ezm/eO+NwkUv0LNB+EOGb0T3ZoAoGCCqGSM49AwEHoUQDQgAE7bYnzASAQqtEBWsSauYw+I2lB4xkvVWyKcUvTYCucV35UDxFyRP/vVBJdE3/yDaRcwMOSnqU8ZA0BpDPIvRIwA==",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+            "address": [
+              "172.16.0.2/32",
+              "2606:4700:110:8036:bd51:c183:eea5:9902/128"
+            ]
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "alpn": [
+            "h3"
+          ]
+        }
+      },
+      "tag": "H3 | Worker | 2606:4700:103:0:dc3a:7abb:4ca7:1f6d | 4443"
+    }
+  ]
+}
