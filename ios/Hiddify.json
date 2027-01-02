@@ -1,0 +1,462 @@
+# profile-title: MASQUE-To-Hiddify
+{
+  "_Hiddify_Singbox": [
+    "Keep your client and its core up to date; some versions may not support MASQUE",
+    "Use MASQUE with official endpoints only",
+    "For technical research only. Delete the config after 24 hours",
+    "Works only with the latest Hiddify (newer than v5.5.5)"
+  ],
+  "log": {
+    "level": "info"
+  },
+  "outbounds": [
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Direct | 162.159.199.2 | 4500",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.199.2:4500",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.199.2:4500",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Direct | 162.159.198.53 | 4500",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.53:4500",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.53:4500",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Direct | 162.159.198.245 | 8095",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.245:8095",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.245:8095",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Direct | 2606:4700:103::2 | 443",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": true,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Direct | 2606:4700:103:0:ad22:ac5e:5840:9764 | 8443",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": true,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "",
+        "endpoint_v6": "[2606:4700:103:0:ad22:ac5e:5840:9764]:8443",
+        "endpoint_h2_v4": "",
+        "endpoint_h2_v6": "[2606:4700:103:0:ad22:ac5e:5840:9764]:8443",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Direct | 2606:4700:103:0:70a4:7b04:9cbf:8138 | 1701",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": true,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "",
+        "endpoint_v6": "[2606:4700:103:0:70a4:7b04:9cbf:8138]:1701",
+        "endpoint_h2_v4": "",
+        "endpoint_h2_v6": "[2606:4700:103:0:70a4:7b04:9cbf:8138]:1701",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Direct | 162.159.199.2 | 500",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.199.2:500",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.199.2:500",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Direct | 162.159.198.199 | 8095",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.199:8095",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.199:8095",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Direct | 162.159.198.63 | 4443",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.63:4443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.63:4443",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Direct | 2606:4700:104::2 | 8443",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": true,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "",
+        "endpoint_v6": "[2606:4700:104::2]:8443",
+        "endpoint_h2_v4": "",
+        "endpoint_h2_v6": "[2606:4700:104::2]:8443",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Direct | 2606:4700:103:0:61cd:1e8f:8b60:63f6 | 4443",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": true,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "",
+        "endpoint_v6": "[2606:4700:103:0:61cd:1e8f:8b60:63f6]:4443",
+        "endpoint_h2_v4": "",
+        "endpoint_h2_v6": "[2606:4700:103:0:61cd:1e8f:8b60:63f6]:4443",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Direct | 2606:4700:103:0:5c40:83a7:1f91:9361 | 4443",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": true,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "",
+        "endpoint_v6": "[2606:4700:103:0:5c40:83a7:1f91:9361]:4443",
+        "endpoint_h2_v4": "",
+        "endpoint_h2_v6": "[2606:4700:103:0:5c40:83a7:1f91:9361]:4443",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Worker | 162.159.198.2 | 1701",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.2:1701",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.2:1701",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Worker | 162.159.198.94 | 4500",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.94:4500",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.94:4500",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Worker | 162.159.198.227 | 8443",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.227:8443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.227:8443",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Worker | 2606:4700:103::2 | 8095",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": true,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "",
+        "endpoint_v6": "[2606:4700:103::2]:8095",
+        "endpoint_h2_v4": "",
+        "endpoint_h2_v6": "[2606:4700:103::2]:8095",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Worker | 2606:4700:103:0:66bc:a503:3ee:96ed | 443",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": true,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "",
+        "endpoint_v6": "[2606:4700:103:0:66bc:a503:3ee:96ed]:443",
+        "endpoint_h2_v4": "",
+        "endpoint_h2_v6": "[2606:4700:103:0:66bc:a503:3ee:96ed]:443",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Worker | 2606:4700:103:0:3a22:1cdb:a23e:2d92 | 8095",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": true,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "",
+        "endpoint_v6": "[2606:4700:103:0:3a22:1cdb:a23e:2d92]:8095",
+        "endpoint_h2_v4": "",
+        "endpoint_h2_v6": "[2606:4700:103:0:3a22:1cdb:a23e:2d92]:8095",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Worker | 162.159.198.2 | 443",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Worker | 162.159.198.13 | 500",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.13:500",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.13:500",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Worker | 162.159.198.43 | 1701",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.43:1701",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.43:1701",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Worker | 2606:4700:104::2 | 8443",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": true,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "",
+        "endpoint_v6": "[2606:4700:104::2]:8443",
+        "endpoint_h2_v4": "",
+        "endpoint_h2_v6": "[2606:4700:104::2]:8443",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Worker | 2606:4700:103:0:3783:2616:5290:688b | 8095",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": true,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "",
+        "endpoint_v6": "[2606:4700:103:0:3783:2616:5290:688b]:8095",
+        "endpoint_h2_v4": "",
+        "endpoint_h2_v6": "[2606:4700:103:0:3783:2616:5290:688b]:8095",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Worker | 2606:4700:103:0:17e5:de25:7bda:ae3d | 4500",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": true,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "",
+        "endpoint_v6": "[2606:4700:103:0:17e5:de25:7bda:ae3d]:4500",
+        "endpoint_h2_v4": "",
+        "endpoint_h2_v6": "[2606:4700:103:0:17e5:de25:7bda:ae3d]:4500",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    }
+  ]
+}

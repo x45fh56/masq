@@ -1,0 +1,1090 @@
+# profile-title: MASQUE-To-Hiddify
+{
+  "_Hiddify_Singbox": [
+    "Keep your client and its core up to date; some versions may not support MASQUE",
+    "Use MASQUE with official endpoints only",
+    "For technical research only. Delete the config after 24 hours",
+    "Works only with the latest Hiddify (newer than v5.5.5)"
+  ],
+  "log": {
+    "level": "info"
+  },
+  "outbounds": [
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | TGJU | 162.159.198.170 | 1701",
+      "vhttp": "auto",
+      "server_name": "tgju.org",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.170:1701",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.170:1701",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | TGJU | 162.159.198.241 | 500",
+      "vhttp": "auto",
+      "server_name": "tgju.org",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.241:500",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.241:500",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Cloudflare website | 162.159.198.155 | 500",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.155:500",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.155:500",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Cloudflare website | 162.159.198.184 | 4500",
+      "vhttp": "auto",
+      "server_name": "www.cloudflare.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.184:4500",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.184:4500",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Steam repo | 162.159.198.235 | 500",
+      "vhttp": "auto",
+      "server_name": "repo.steampowered.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.235:500",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.235:500",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Steam repo | 162.159.198.130 | 443",
+      "vhttp": "auto",
+      "server_name": "repo.steampowered.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.130:443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.130:443",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Activision | 162.159.198.250 | 8095",
+      "vhttp": "auto",
+      "server_name": "profile.activision.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.250:8095",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.250:8095",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Activision | 162.159.198.130 | 8443",
+      "vhttp": "auto",
+      "server_name": "profile.activision.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.130:8443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.130:8443",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Steam store | 162.159.198.198 | 443",
+      "vhttp": "auto",
+      "server_name": "store.steampowered.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.198:443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.198:443",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Steam store | 162.159.198.150 | 4500",
+      "vhttp": "auto",
+      "server_name": "store.steampowered.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.150:4500",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.150:4500",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Dynu | 162.159.198.110 | 443",
+      "vhttp": "auto",
+      "server_name": "dynu.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.110:443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.110:443",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Dynu | 162.159.198.7 | 8095",
+      "vhttp": "auto",
+      "server_name": "dynu.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.7:8095",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.7:8095",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Cloudflare speed test | 162.159.198.209 | 8443",
+      "vhttp": "auto",
+      "server_name": "speed.cloudflare.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.209:8443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.209:8443",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Cloudflare speed test | 162.159.198.17 | 4500",
+      "vhttp": "auto",
+      "server_name": "speed.cloudflare.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.17:4500",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.17:4500",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Cloudflare CDN | 162.159.198.28 | 443",
+      "vhttp": "auto",
+      "server_name": "cdnjs.cloudflare.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.28:443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.28:443",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Cloudflare CDN | 162.159.198.156 | 8095",
+      "vhttp": "auto",
+      "server_name": "cdnjs.cloudflare.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.156:8095",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.156:8095",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Cloudflare developers | 162.159.198.123 | 8443",
+      "vhttp": "auto",
+      "server_name": "cloudflare.dev",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.123:8443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.123:8443",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Cloudflare developers | 162.159.198.123 | 4443",
+      "vhttp": "auto",
+      "server_name": "cloudflare.dev",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.123:4443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.123:4443",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Cloudflare research | 162.159.198.206 | 1701",
+      "vhttp": "auto",
+      "server_name": "research.cloudflare.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.206:1701",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.206:1701",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Cloudflare research | 162.159.198.62 | 8095",
+      "vhttp": "auto",
+      "server_name": "research.cloudflare.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.62:8095",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.62:8095",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | MASQUE default | 162.159.198.246 | 8443",
+      "vhttp": "auto",
+      "server_name": "consumer-masque.cloudflareclient.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.246:8443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.246:8443",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | MASQUE default | 162.159.198.58 | 4443",
+      "vhttp": "auto",
+      "server_name": "consumer-masque.cloudflareclient.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.58:4443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.58:4443",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | DeepSeek | 162.159.198.172 | 8443",
+      "vhttp": "auto",
+      "server_name": "www.deepseek.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.172:8443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.172:8443",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | DeepSeek | 162.159.198.11 | 1701",
+      "vhttp": "auto",
+      "server_name": "www.deepseek.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.11:1701",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.11:1701",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | SpeedTest | 162.159.198.204 | 8095",
+      "vhttp": "auto",
+      "server_name": "www.speedtest.net",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.204:8095",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.204:8095",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | SpeedTest | 162.159.198.165 | 500",
+      "vhttp": "auto",
+      "server_name": "www.speedtest.net",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.165:500",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.165:500",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | ZeroTrust default | 162.159.198.50 | 8095",
+      "vhttp": "auto",
+      "server_name": "zt-masque.cloudflareclient.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.50:8095",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.50:8095",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | ZeroTrust default | 162.159.198.49 | 8443",
+      "vhttp": "auto",
+      "server_name": "zt-masque.cloudflareclient.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.49:8443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.49:8443",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Microsoft | 162.159.198.113 | 4443",
+      "vhttp": "auto",
+      "server_name": "www.microsoft.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.113:4443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.113:4443",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Microsoft | 162.159.198.83 | 8443",
+      "vhttp": "auto",
+      "server_name": "www.microsoft.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.83:8443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.83:8443",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Apple | 162.159.198.129 | 1701",
+      "vhttp": "auto",
+      "server_name": "www.apple.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.129:1701",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.129:1701",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Apple | 162.159.198.106 | 8095",
+      "vhttp": "auto",
+      "server_name": "www.apple.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.106:8095",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.106:8095",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Bing | 162.159.198.23 | 8443",
+      "vhttp": "auto",
+      "server_name": "www.bing.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.23:8443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.23:8443",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Bing | 162.159.198.103 | 443",
+      "vhttp": "auto",
+      "server_name": "www.bing.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.103:443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.103:443",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Oracle | 162.159.198.11 | 443",
+      "vhttp": "auto",
+      "server_name": "www.oracle.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.11:443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.11:443",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Oracle | 162.159.198.29 | 8443",
+      "vhttp": "auto",
+      "server_name": "www.oracle.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.29:8443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.29:8443",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Moonshot (Kimi) | 162.159.198.153 | 8095",
+      "vhttp": "auto",
+      "server_name": "www.kimi.ai",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.153:8095",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.153:8095",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Moonshot (Kimi) | 162.159.198.190 | 8443",
+      "vhttp": "auto",
+      "server_name": "www.kimi.ai",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.190:8443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.190:8443",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | University of Macau | 162.159.198.185 | 500",
+      "vhttp": "auto",
+      "server_name": "www.um.edu.mo",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.185:500",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.185:500",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | University of Macau | 162.159.198.106 | 4500",
+      "vhttp": "auto",
+      "server_name": "www.um.edu.mo",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.106:4500",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.106:4500",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | HKU | 162.159.198.221 | 4443",
+      "vhttp": "auto",
+      "server_name": "www.hku.hk",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.221:4443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.221:4443",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | HKU | 162.159.198.9 | 500",
+      "vhttp": "auto",
+      "server_name": "www.hku.hk",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.9:500",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.9:500",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | NTU Singapore | 162.159.198.192 | 4443",
+      "vhttp": "auto",
+      "server_name": "www.ntu.edu.sg",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.192:4443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.192:4443",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | NTU Singapore | 162.159.198.93 | 8095",
+      "vhttp": "auto",
+      "server_name": "www.ntu.edu.sg",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.93:8095",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.93:8095",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Oxford | 162.159.198.149 | 500",
+      "vhttp": "auto",
+      "server_name": "www.ox.ac.uk",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.149:500",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.149:500",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Oxford | 162.159.198.68 | 8095",
+      "vhttp": "auto",
+      "server_name": "www.ox.ac.uk",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.68:8095",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.68:8095",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Harvard | 162.159.198.162 | 8443",
+      "vhttp": "auto",
+      "server_name": "www.harvard.edu",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.162:8443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.162:8443",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Harvard | 162.159.198.46 | 8443",
+      "vhttp": "auto",
+      "server_name": "www.harvard.edu",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.46:8443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.46:8443",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | MIT | 162.159.198.132 | 4500",
+      "vhttp": "auto",
+      "server_name": "www.mit.edu",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.132:4500",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.132:4500",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | MIT | 162.159.198.237 | 8443",
+      "vhttp": "auto",
+      "server_name": "www.mit.edu",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.237:8443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.237:8443",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | Stanford | 162.159.198.9 | 8443",
+      "vhttp": "auto",
+      "server_name": "www.stanford.edu",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.9:8443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.9:8443",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | Stanford | 162.159.198.119 | 4443",
+      "vhttp": "auto",
+      "server_name": "www.stanford.edu",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.119:4443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.119:4443",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | CDN | 162.159.198.128 | 1701",
+      "vhttp": "auto",
+      "server_name": "cdn.jsdelivr.net",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.128:1701",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.128:1701",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | CDN | 162.159.198.242 | 8443",
+      "vhttp": "auto",
+      "server_name": "cdn.jsdelivr.net",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.242:8443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.242:8443",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | VISA China | 162.159.198.140 | 8443",
+      "vhttp": "auto",
+      "server_name": "www.visa.cn",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.140:8443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.140:8443",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | VISA China | 162.159.198.49 | 443",
+      "vhttp": "auto",
+      "server_name": "www.visa.cn",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIHqYegZ9oeWXsB/b/22G1at/4lgt/lkOUTEEYpl11DSPoAoGCCqGSM49AwEHoUQDQgAE0qvjmVQ1gOYg5cp6fqzybDlYZZqjcD82fETwmhPLtGvJVEGhSj5yACfChWKU3LL7ArXZVcot7LdJYZ2MEpFs9Q==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8fa7:cdbd:d757:555b:3fd1",
+        "endpoint_v4": "162.159.198.49:443",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.49:443",
+        "endpoint_h2_v6": "",
+        "id": "be90c47c-aa5f-4c68-bc19-eb77dbab31b0",
+        "license": "q6Pe12Q8-6wCa54f8-476B2Afs"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H2 | VISA US | 162.159.198.199 | 1701",
+      "vhttp": "auto",
+      "server_name": "visa.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.199:1701",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.199:1701",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "H3 | VISA US | 162.159.198.86 | 8095",
+      "vhttp": "auto",
+      "server_name": "visa.com",
+      "use_ipv6": false,
+      "device": {
+        "private_key": "MHcCAQEEIOP3TISkh7GGXkJcWP4VfEwvUkSjSArBGUfpCHrE/jZtoAoGCCqGSM49AwEHoUQDQgAE2JLFSML5snIYuEyP9YlwfaC1Xq9wyt6g5sf7FZlNJhEXYfaUiUxnzqBW6dnv4xOQW886xUQsGRtdRkcTY8H35g==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:840b:5a97:6919:566:34d2",
+        "endpoint_v4": "162.159.198.86:8095",
+        "endpoint_v6": "",
+        "endpoint_h2_v4": "162.159.198.86:8095",
+        "endpoint_h2_v6": "",
+        "id": "9127fc32-aa4a-4987-a4b9-3c1149a02807"
+      }
+    }
+  ]
+}
